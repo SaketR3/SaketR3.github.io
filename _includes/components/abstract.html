@@ -1,0 +1,5 @@
+{% assign abs = include.abstract | strip | xml_escape %}
+{% assign short = abs | truncatewords: 45, "" %}
+<div class="archive__item-excerpt pub-abstract" itemprop="description">
+  <p><span class="abs-short">{{ short }}... <a href="#" class="abs-toggle">see more</a></span><span class="abs-full" hidden>{{ abs }} <a href="#" class="abs-toggle">see less</a></span></p>
+</div>

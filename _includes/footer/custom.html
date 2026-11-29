@@ -3,4 +3,28 @@
 <!-- Support for MathJax -->
 <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
 
+<!-- Publication toggles: abstract "see more" and LaTeX citation -->
+<script>
+  document.addEventListener('click', function (e) {
+    var abs = e.target.closest('.abs-toggle');
+    if (abs) {
+      e.preventDefault();
+      var p = abs.closest('.pub-abstract');
+      var full = p.querySelector('.abs-full');
+      var expand = full.hidden;
+      full.hidden = !expand;
+      p.querySelector('.abs-short').hidden = expand;
+      return;
+    }
+    var bib = e.target.closest('.bib-toggle');
+    if (bib) {
+      var pre = bib.closest('.pub-links').nextElementSibling;
+      var show = pre.hidden;
+      pre.hidden = !show;
+      bib.setAttribute('aria-expanded', show);
+      bib.textContent = show ? 'Hide LaTeX citation' : 'Show LaTeX citation';
+    }
+  });
+</script>
+
 <!-- end custom footer snippets -->

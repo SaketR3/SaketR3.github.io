@@ -36,3 +36,20 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* Publication entries: buttons and BibTeX block */
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 0.5em 0;
+
+  .btn { margin: 0; text-decoration: none; }
+}
+
+.bib-entry {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 0.75em;
+  padding: 0.75em 1em;
+  margin: 0.5em 0 1em;
+}

@@ -1,15 +1,25 @@
 ---
-title: "HumblePRM: Improving VLM Abstention in Safety Situations via PRMs"
+title: "HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling"
 collection: publications
 category: workshops
 permalink: /publication/2026-09-01-humbleprm
-excerpt: 'A process reward model that grades perception and calibration separately, teaching VLMs to abstain when visual evidence is ambiguous. It raises calibrated abstention on ambiguous images by 27% (relative) over a matched outcome reward model while cutting over-abstention by 59%. [Model](https://huggingface.co/SaketR1/HumblePRM)'
-date: 2026-09-01
-venue: 'NeurIPS Grounded & Faithful VLMs and Trustworthy AI for Good Workshops'
+date: 2026-11-24
+venue_label: 'Accepted to'
+venue: 'NeurIPS 2026 Grounded & Faithful VLMs and Trustworthy AI for Good Workshops'
 paperurl: 'https://arxiv.org/abs/2611.33452'
-citation: '<b>Saket Reddy</b>, Ke Yang, and ChengXiang Zhai. (2026). &quot;HumblePRM: Improving VLM Abstention in Safety Situations via PRMs.&quot; <i>NeurIPS Grounded & Faithful VLMs, Trustworthy AI for Good Workshops</i>.'
+citation: '<b>Saket Reddy</b>, Ke Yang, and ChengXiang Zhai. (2026). &quot;HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling.&quot; <i>arXiv preprint arXiv:2611.33452</i>.'
+abstract: >-
+  Reliable deployment of Vision Language Models (VLMs) requires that a model's expressed confidence remain grounded in what it can actually see, and that it recognize when the visual evidence is too ambiguous to commit to a confident response. Standard post-training uses outcome reward models (ORMs) that supervise only the final decision, rewarding a confident answer regardless of whether the image supports one, while existing methods either tend to detect uncertainty post-hoc or assume an objective verdict always exists. We instead split multimodal reasoning into two stages: perception, where the model must factually describe the scene, and calibration, where it must judge whether that evidence is sufficient to commit to a conclusion. We introduce HumblePRM, a lightweight process reward model (PRM) that scores each stage independently, rewarding agreement between evidence and expressed confidence rather than outcome correctness alone. Training with HumblePRM increases abstention due to uncertainty on ambiguous inputs considerably while leaving accuracy on clear images roughly unchanged. We also find that the improvement transfers to Gemma 4 E4B, a larger, popular edge model. Our findings show that process reward supervision is a promising route to VLMs with better calibrated abstention, ensuring more reliability rather than unpredictable behavior.
+bibtex: |
+  @misc{reddy2026humbleprmimprovingvlmabstention,
+        title={HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling},
+        author={Saket Reddy and Ke Yang and ChengXiang Zhai},
+        year={2026},
+        eprint={2611.33452},
+        archivePrefix={arXiv},
+        primaryClass={cs.CV},
+        url={https://arxiv.org/abs/2611.33452},
+  }
 ---
 
-* Designed [HumblePRM](https://huggingface.co/SaketR1/HumblePRM), a process reward model (PRM) that grades **perception** and **calibration** separately, trained on 3,000 step-labeled traces with independently corrupted steps and synthetic ambiguous images across 10 categories.
-* Training Qwen 3.5 2B with HumblePRM **raised calibrated abstention on ambiguous images by 27%** (relative) over a matched outcome reward model (61.6% vs. 48.3%), while matching its clear-image accuracy and **cutting over-abstention by 59%** (4.8% vs. 11.7%).
-* The abstention gain transferred to Gemma 4 E4B (+15%).
+**Abstract:** {{ page.abstract }}

@@ -1,20 +1,9 @@
-<!-- Render the citation if supplied -->
-{% if include.citation %}
-Recommended citation: {{ include.citation }}<br />
-{% endif %}
-<!-- Create the variable so it exists in the event there is no citation -->
-{% assign block = "" %}
-{% if include.paperurl %}
-{% capture block %}{{ block }}<a href="{{ include.paperurl }}">Download Paper</a> | {% endcapture %}
-{% endif %}
-{% if include.slidesurl %}
-{% capture block %}{{ block }}<a href="{{ include.slidesurl }}">Download Slides</a> | {% endcapture %}
-{% endif %}
-{% if include.bibtexurl %}
-{% capture block %}{{ block }}<a href="{{ include.bibtexurl }}">Download BibTeX</a> | {% endcapture %}
-{% endif %}
-<!-- If we have a block, display it after removing the pipe -->
-{% if block.size > 0 %}
-{% assign length = block.size | minus: 3 %}
-{{ block | slice: 0, length }}
+<!-- Paper / slides links and a toggle that reveals the BibTeX entry -->
+{% if include.paperurl or include.slidesurl or include.bibtex %}
+<div class="pub-links">
+  {% if include.paperurl %}<a href="{{ include.paperurl }}" class="btn btn--inverse btn--small">Paper</a>{% endif %}
+  {% if include.slidesurl %}<a href="{{ include.slidesurl }}" class="btn btn--inverse btn--small">Slides</a>{% endif %}
+  {% if include.bibtex %}<button type="button" class="btn btn--inverse btn--small bib-toggle" aria-expanded="false">Show LaTeX citation</button>{% endif %}
+</div>
+{% if include.bibtex %}<pre class="bib-entry" hidden>{{ include.bibtex | strip | xml_escape }}</pre>{% endif %}
 {% endif %}

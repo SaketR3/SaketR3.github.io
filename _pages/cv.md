@@ -18,23 +18,19 @@ Education
 Research experience
 ======
 * **May – Oct. 2026**: AI Research Intern, DatologyAI
-  * *Follow the Gradient: Tracing Safety Degradation Back to Data*
-  * Advisor: Dr. Pratyush Maini
+  * *Follow the Gradient: Tracing Safety Degradation Back to Training Data*
 
 * **Feb. – Sept. 2026**: Undergraduate Researcher, UIUC
-  * *HumblePRM: Improving VLM Abstention in Safety Situations*
-  * Advisor: Prof. ChengXiang Zhai
+  * *HumblePRM: Improving VLM Abstention in Ambiguous Situations*
 
 * **Feb. – May 2026**: Research Fellow, SPAR (Supervised Program for Alignment Research)
   * *A Geometric Perspective on Stabilizing Value Conflict Resolution*
-  * Mentor: Andy Liu
 
 * **Feb. – May 2026**: Undergraduate Researcher, UIUC
-  * *ShallowBench: Benchmarking Generative Models on Shallow Targets*
+  * *ShallowBench: Benchmarking Generative Drug Design Models on Shallow-Pocket Targets*
 
 * **May 2025 – Jan. 2026**: Undergraduate Researcher, UIUC
-  * *BiasGRPO: Stabilizing Bias Mitigation with GRPO*
-  * Advisor: Prof. ChengXiang Zhai
+  * *BiasGRPO: Stabilizing Bias Mitigation via Group-Relative Policy Optimization*
 
 Relevant coursework
 ======
@@ -48,11 +44,5 @@ Relevant coursework
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
