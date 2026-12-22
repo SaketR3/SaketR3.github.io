@@ -11,4 +11,5 @@ I am an undergraduate at the University of Illinois Urbana-Champaign (UIUC), stu
 
 News
 ======
-* **11/2/26**: Released [SafeTulu](https://huggingface.co/datasets/DatologyAI/SafeTulu), a version of Tulu 3 with the 20% of examples most gradient-aligned with unsafe responses removed, along with the [SafeTulu Space](https://huggingface.co/spaces/DatologyAI/SafeTulu-Space), which lets researchers build their own customized versions of SafeTulu (e.g., changing the removal fraction or filtering only certain subsets).
+* **12/17/26: My first-author paper, [Follow the Gradient](https://arxiv.org/abs/2610.37481), was accepted to ICLR 2027!**
+* **11/2/26**: Released [SafeTulu](https://huggingface.co/datasets/DatologyAI/SafeTulu) from my Follow the Gradient paper, a version of Tulu 3 with the 20% of examples most gradient-aligned with unsafe responses removed, along with the [SafeTulu Space](https://huggingface.co/spaces/DatologyAI/SafeTulu-Space), which lets researchers build their own customized versions of SafeTulu (e.g., changing the removal fraction or filtering only certain subsets).
